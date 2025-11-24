@@ -1,0 +1,730 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #050202;
+    font-family: Arial, sans-serif;
+}
+
+
+.frame {
+    position: relative;
+    width: 800px; /* Tamaño del marco */
+    height: 400px; /* Tamaño del marco */
+    border: 5px solid #ffffff; /* Borde blanco para el marco */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* Sombra para resaltar */
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    background-color: #020101; /* Fondo negro dentro del marco */
+}
+
+.frame .titulo {
+    font-family: 'Lobster', cursive; /* Fuente atractiva */
+    font-size: 2em; /* Tamaño de fuente grande */
+    font-weight: 700; /* Negrita */
+    color: #FFDA44; /* Color dorado */
+    text-align: center; /* Centrado */
+    margin-top: 0px; /* Margen superior */
+    margin-bottom: 10px; /* Margen inferior */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para resaltar */
+    letter-spacing: 2px; /* Espaciado entre letras */
+    position: absolute; /* Posición absoluta */
+    top: -30px; /* Ajusta la posición desde la parte superior */
+    left: 30%; /* Mueve el título al centro horizontalmente */
+    transform: translateX(-50%); /* Compensa el desplazamiento para centrarlo */
+    transition: color 0.3s; /* Transición suave para el color */
+}
+
+.frame .titulo:hover {
+    color: #10e01b; /* Cambia el color al pasar el ratón */
+}
+
+
+
+
+
+.sunflower {
+    position: relative;
+    width: 200px;
+    height: 250px;
+}
+
+/* Centro de la flor */
+.center {
+    width: 70px;
+    height: 70px;
+    background-color: #8B4513; /* Marrón */
+    border-radius: 50%;
+    position: absolute;
+    z-index: 2;
+    top: 75px;
+    left: 65px;
+    opacity: 1;
+}
+
+/* Estilo de los pétalos */
+.petal {
+    width: 100px;
+    height: 50px;
+    background-color: #FFD700; /* Amarillo */
+    border: 2px solid #FFA500; /* Borde anaranjado */
+    border-radius: 50%;
+    position: absolute;
+    z-index: 2;
+    opacity: 1;
+}
+
+/* Estilo de las hojas */
+.leaf {
+    width: 80px;
+    height: 40px;
+    background-color: #006400; /* Verde oscuro */
+    border-radius: 20px;
+    position: absolute;
+    z-index: 1;
+    opacity: 1;
+}
+
+/* Posicionamiento inicial de los pétalos en la parte inferior */
+.petal1, .petal2, .petal3, .petal4, .petal5, .petal6, .petal7, .petal8 {
+    top: 120%; /* Parte inferior del marco */
+    transform: translate(-50%, 0); /* Coloca los pétalos en la parte inferior */
+}
+
+/* Posicionamiento de los pétalos */
+.petal1 { transform: translate(-50%, -40%) rotate(180deg); }
+.petal2 {  transform: translate(-100%, -40%) rotate(200deg);}
+.petal3 {  transform: translate(-150%, -40%) rotate(220deg); }
+.petal4 {  transform: translate(-200%, -40%) rotate(160deg); }
+.petal5 {  transform: translate(-250%, -40%) rotate(140deg); }
+.petal6 {  transform: translate(-300%, -40%) rotate(240deg); }
+.petal7 {  transform: translate(-350%, -40%) rotate(180deg); }
+.petal8 {  transform: translate(-400%, -40%) rotate(200deg); }
+
+
+
+
+/* Posicionamiento inicial de las hojas en la parte inferior */
+.leaf1, .leaf2 {
+    top: 120%; /* Parte inferior del marco */
+    transform: translate(-50%, 0); /* Coloca las hojas en la parte inferior */
+}
+
+/* Posicionamiento de las hojas */
+.leaf1 { transform: translate(-400%, -40%) rotate(250deg);  }
+.leaf2 { transform: translate(-450%, -40%) rotate(200deg); }
+
+
+
+.stem {
+    width: 15px;
+    height: 200px;
+    background-color: #228B22; /* Verde bosque */
+    position: absolute;
+    top: 150px;
+    left: 92px;
+    opacity: 1;
+}
+/*------------segunda flor------------*/
+
+
+
+
+/* Centro de la flor */
+.centro {
+    width: 70px;
+    height: 70px;
+    background-color: hsl(25, 86%, 48%); /* Marrón */
+    border-radius: 50%;
+    position: absolute;
+    top: 75px;
+    left: 200px;
+    opacity: 1;
+}
+
+/* Estilo de los pétalos */
+.petalo {
+    width: 100px;
+    height: 50px;
+    background-color: #fa1616; /* Amarillo */
+    border: 2px solid #e90813; /* Borde anaranjado */
+    border-radius: 50%;
+    position: absolute;
+    z-index: 1;
+    opacity: 1;
+}
+
+/* Estilo de las hojas */
+.hoja {
+    width: 80px;
+    height: 40px;
+    background-color: #006400; /* Verde oscuro */
+    border-radius: 20px;
+    position: absolute;
+    z-index: 0;
+    opacity: 1;
+}
+
+/* Posicionamiento inicial de los pétalos en la parte inferior */
+.petalo1, .petalo2, .petalo3, .petalo4, .petalo5, .petalo6, .petalo7, .petalo8 {
+    top: 120%; /* Parte inferior del marco */
+    transform: translate(-50%, 0); /* Coloca los pétalos en la parte inferior */
+}
+
+/* Posicionamiento de los pétalos */
+.petalo1 { transform: translate(0%, -40%) rotate(180deg); }
+.petalo2 {  transform: translate(50%, -40%) rotate(200deg);}
+.petalo3 {  transform: translate(100%, -40%) rotate(220deg); }
+.petalo4 {  transform: translate(150%, -40%) rotate(160deg); }
+.petalo5 {  transform: translate(200%, -40%) rotate(140deg); }
+.petalo6 {  transform: translate(-300%, -40%) rotate(260deg); }
+.petalo7 {  transform: translate(-350%, -40%) rotate(195deg); }
+.petalo8 {  transform: translate(-400%, -40%) rotate(120deg); }
+
+
+
+
+/* Posicionamiento inicial de las hojas en la parte inferior */
+.hoja1, .hoja2 {
+    top: 120%; /* Parte inferior del marco */
+    transform: translate(-50%, 0); /* Coloca las hojas en la parte inferior */
+}
+
+/* Posicionamiento de las hojas */
+.hoja1 { transform: translate(-40%, -40%) rotate(250deg);  }
+.hoja2 { transform: translate(-80%, -40%) rotate(200deg); }
+
+
+
+.tallo {
+    width: 15px;
+    height: 260px;
+    background-color: #228B22; /* Verde bosque */
+    position: absolute;
+    top: 130px;
+    left: 140px;
+    transform:  rotate(30deg);
+    opacity: 1;
+}
+
+/*.------------------ flor 3 --------------*/
+
+
+
+/* Centro de la flor */
+.centros {
+    width: 70px;
+    height: 70px;
+    background-color: hsl(268, 86%, 48%); /* Marrón */
+    border-radius: 50%;
+    position: absolute;
+    top: 75px;
+    left: -65px;
+    opacity: 1;
+}
+
+/* Estilo de los pétalos */
+.petalos {
+    width: 100px;
+    height: 50px;
+    background-color: #0d48ec; /* Amarillo */
+    border: 2px solid #9857ec; /* Borde anaranjado */
+    border-radius: 50%;
+    position: absolute;
+    opacity: 1;
+}
+
+/* Estilo de las hojas */
+.hojas {
+    width: 80px;
+    height: 40px;
+    background-color: #006400; /* Verde oscuro */
+    border-radius: 20px;
+    position: absolute;
+    z-index: 0;
+    opacity: 1;
+}
+
+/* Posicionamiento inicial de los pétalos en la parte inferior */
+.petalos1, .petalos2, .petalos3, .petalos4, .petalos5, .petalos6, .petalos7, .petalos8 {
+    top: 120%; /* Parte inferior del marco */
+    transform: translate(-50%, 0); /* Coloca los pétalos en la parte inferior */
+}
+
+/* Posicionamiento de los pétalos */
+.petalos1 { transform: translate(0%, -40%) rotate(180deg); }
+.petalos2 {  transform: translate(50%, -40%) rotate(200deg);}
+.petalos3 {  transform: translate(100%, -40%) rotate(220deg); }
+.petalos4 {  transform: translate(500%, -40%) rotate(160deg); }
+.petalos5 {  transform: translate(450%, -40%) rotate(140deg); }
+.petalos6 {  transform: translate(300%, -40%) rotate(260deg); }
+.petalos7 {  transform: translate(350%, -40%) rotate(195deg); }
+.petalos8 {  transform: translate(400%, -40%) rotate(120deg); }
+
+
+
+
+/* Posicionamiento inicial de las hojas en la parte inferior */
+.hojas1, .hojas2 {
+    top: 120%; /* Parte inferior del marco */
+    transform: translate(-50%, 0); /* Coloca las hojas en la parte inferior */
+}
+
+/* Posicionamiento de las hojas */
+.hojas1 { transform: translate(320%, -40%) rotate(250deg);  }
+.hojas2 { transform: translate(350%, -40%) rotate(200deg); }
+
+
+
+.tallos {
+    width: 15px;
+    height: 260px;
+    background-color: #228B22; /* Verde bosque */
+    position: absolute;
+    top: 130px;
+    left: 44px;
+    transform:  rotate(-30deg);
+    opacity: 1;
+}
+
+
+/* Estilos para el overlay (pantalla superpuesta) */
+#overlay {
+    position: fixed; /* Fijo para superponerse a toda la página */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo negro semitransparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Se asegura de que esté al frente de todo */
+}
+
+/* Estilo para el contenido del popup */
+#popup {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#popup h1 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+#popup p {
+    margin: 0 0 20px 0;
+    color: #555;
+}
+
+/* Estilos para el overlay (pantalla superpuesta) */
+#overlay {
+    position: fixed; /* Fijo para superponerse a toda la página */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(7, 3, 3, 0.7); /* Fondo negro semitransparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Se asegura de que esté al frente de todo */
+}
+
+/* Estilo para el contenido del popup */
+#popup {
+    background-color: rgb(200, 250, 19);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#popup h1 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+#popup p {
+    margin: 0 0 20px 0;
+    color: #555;
+}
+
+/* Estilo del botón de aceptar */
+#accept-button {
+    background-color: rgb(50, 150, 200); /* Color azul */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#accept-button:hover {
+    background-color: rgb(30, 130, 180); /* Cambio de color al pasar el mouse */
+}
+
+
+/*animacion para las hojas*/
+
+@keyframes movhoja1 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(105px, -140px)  rotate(45deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+@keyframes movhoja2 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(15px, -140px)  rotate(-45deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+@keyframes movhoja3 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-75px, -130px)  rotate(90deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+@keyframes movhoja4 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-5px, -170px)  rotate(210deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+@keyframes movhoja5 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(130px, -170px)  rotate(160deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+@keyframes movhoja6 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(185px, -130px)  rotate(90deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+
+/*animacion para la segunda flor*/
+@keyframes movflor1 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(185px, -130px)  rotate(90deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+/* Animación para mover el segundo pétalo */
+@keyframes movflor2 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(245px, -157.5px) rotate(45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes movflor3 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(270px, -220px) rotate(180deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes movflor4 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(245px, -280px) rotate(-45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes movflor5 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(185px, -305px) rotate(90deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes movflor6 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(122.5px, -280px) rotate(45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes movflor7 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(97.5px, -220px) rotate(180deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes movflor8 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(122.5px, -157.5px) rotate(-45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+
+
+/* Animacion para mover la tercera flor */
+@keyframes mov1 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-85px, -130px)  rotate(90deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+@keyframes mov2 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-22.5px, -157.5px) rotate(45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes mov3 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(4px, -220px) rotate(180deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes mov4 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-22.5px, -280px) rotate(-45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes mov5 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-82.5px, -305px) rotate(90deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes mov6 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-142px, -280px) rotate(45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes mov7 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-170px, -220px) rotate(180deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes mov8 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-147px, -157.5px) rotate(-45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+
+
+
+/* Animación para mover el pétalo */
+@keyframes moveToRight {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(50px, -130px)  rotate(90deg); /* Mover el pétalo a la derecha y hacia arriba */
+    }
+}
+/* Animación para mover el segundo pétalo */
+@keyframes moveToLeft {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(110px, -157.5px) rotate(45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes moverpetalo3 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(135px, -220px) rotate(180deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes moverpetalo4 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(110px, -280px) rotate(-45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes moverpetalo5 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(50px, -305px) rotate(90deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes moverpetalo6 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-10px, -280px) rotate(45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes moverpetalo7 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-40px, -220px) rotate(180deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+@keyframes moverpetalo8 {
+    0% {
+        transform: translate(0, 0); /* Posición inicial */
+    }
+    100% {
+        transform: translate(-15px, -157.5px) rotate(-45deg); /* Mover el pétalo 2 a la izquierda y hacia arriba */
+    }
+}
+
+/*moviviento para hojas*/
+#leaf1.move-petal {
+    animation: movhoja1 2s ease forwards; /* Duración de 2 segundos */
+}
+#leaf2.move-petal {
+    animation: movhoja2 2s ease forwards; /* Duración de 2 segundos */
+}
+#hoja1.move-petal {
+    animation: movhoja3 2s ease forwards; /* Duración de 2 segundos */
+}
+#hoja2.move-petal {
+    animation: movhoja4 2s ease forwards; /* Duración de 2 segundos */
+}
+#hojas1.move-petal {
+    animation: movhoja5 2s ease forwards; /* Duración de 2 segundos */
+}
+#hojas2.move-petal {
+    animation: movhoja6 2s ease forwards; /* Duración de 2 segundos */
+}
+
+
+/*movimiento para la segunda flor*/
+#petalo1.move-petal {
+    animation: movflor1 4s ease forwards; /* Duración de 2 segundos */
+}
+
+#petalo2.move-petal {
+    animation: movflor2 4s ease forwards;
+}
+#petalo3.move-petal {
+    animation: movflor3 4s ease forwards;
+}
+#petalo4.move-petal {
+    animation: movflor4 4s ease forwards;
+}
+#petalo5.move-petal {
+    animation: movflor5 4s ease forwards;
+}
+#petalo6.move-petal {
+    animation: movflor6 4s ease forwards;
+}
+#petalo7.move-petal {
+    animation: movflor7 4s ease forwards;
+}
+#petalo8.move-petal {
+    animation: movflor8 4s ease forwards;
+}
+
+/*movimiento para la tercera flor*/
+#petalos1.move-petal {
+    animation: mov1 4s ease forwards; /* Duración de 2 segundos */
+}
+
+#petalos2.move-petal {
+    animation: mov2 4s ease forwards;
+}
+#petalos3.move-petal {
+    animation: mov3 4s ease forwards;
+}
+#petalos4.move-petal {
+    animation: mov4 4s ease forwards;
+}
+#petalos5.move-petal {
+    animation: mov5 4s ease forwards;
+}
+#petalos6.move-petal {
+    animation: mov6 4s ease forwards;
+}
+#petalos7.move-petal {
+    animation: mov7 4s ease forwards;
+}
+#petalos8.move-petal {
+    animation: mov8 4s ease forwards;
+}
+
+/* movimieto para la primera flor*/
+#petal1.move-petal {
+    animation: moveToRight 4s ease forwards; /* Duración de 2 segundos */
+}
+
+#petal2.move-petal {
+    animation: moveToLeft 4s ease forwards;
+}
+#petal3.move-petal {
+    animation: moverpetalo3 4s ease forwards;
+}
+#petal4.move-petal {
+    animation: moverpetalo4 4s ease forwards;
+}
+#petal5.move-petal {
+    animation: moverpetalo5 4s ease forwards;
+}
+#petal6.move-petal {
+    animation: moverpetalo6 4s ease forwards;
+}
+#petal7.move-petal {
+    animation: moverpetalo7 4s ease forwards;
+}
+#petal8.move-petal {
+    animation: moverpetalo8 4s ease forwards;
+}
